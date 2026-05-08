@@ -72,3 +72,9 @@ This repo follows OpenSpec-style spec-driven development:
 - `openspec/changes/mvp-littigio-rag-codigo-penal/design.md`
 - `openspec/changes/mvp-littigio-rag-codigo-penal/tasks.md`
 - `openspec/specs/rag-assistant/spec.md`
+
+## Delivery Docs
+
+- `docs/STATUS.md`: current production status and validation evidence.
+- `docs/CLOSURE.md`: MVP closure note and handoff.
+- `docs/TECHNICAL_DEBT.md`: prioritized technical debt for the next cycle.
