@@ -1,0 +1,19 @@
+{
+  "name": "poc-littigio-ai",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @littigio/web",
+    "build": "npm run build -w @littigio/web",
+    "lint": "npm run lint -w @littigio/web",
+    "typecheck": "npm run typecheck -w @littigio/web",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1"
+  }
+}

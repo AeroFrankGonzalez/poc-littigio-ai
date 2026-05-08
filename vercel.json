@@ -1,0 +1,10 @@
+{
+  "buildCommand": "npm run build",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "env": {
+    "RAG_EMBEDDING_MODEL": "littigio-hash-embedding-v1",
+    "RAG_EMBEDDING_DIMENSIONS": "384"
+  }
+}
+
